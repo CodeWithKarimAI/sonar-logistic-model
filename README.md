@@ -16,3 +16,6 @@ Logistic Regression
 
 ## Accuracy
 Train and test accuracy evaluation included.
+
+## Run on Colab
+https://colab.research.google.com/drive/1AKigFrkXYkSOy6KZm8ryMGM836R19y8f?usp=sharing
